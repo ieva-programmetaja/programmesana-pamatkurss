@@ -7,6 +7,13 @@ Secinājums: str ir a, int ir b un float ir c
 Secinājums: kļūda radās 9. rindā
 Secinājums: šī arī bija ValueError
 Secinājums: nevarēja pārveidot str uz float
+Secinājums: programma izdrukāja 55
+Secinājums: programma saskaitīja
+Secinājums: rezultāts ir 0
+Secinājums: rezultāts ir loģisks
+Secinājums: invalid literal for int() with base 10
+Secinājums: could not convert string to float: 'abc'
+Secinājuums: hp ir bīstmākais, jo viņš var ietekmēt visu gala rezultātu
 
 # Programmēšana - pamatkurss
 Autors: **Ieva Kreņģele**
