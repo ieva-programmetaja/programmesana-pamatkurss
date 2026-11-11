@@ -14,6 +14,7 @@ Secinājums: rezultāts ir loģisks
 Secinājums: invalid literal for int() with base 10
 Secinājums: could not convert string to float: 'abc'
 Secinājuums: hp ir bīstmākais, jo viņš var ietekmēt visu gala rezultātu
+Secinājums: labs mainīgā vārds ir svarīgs, lai saprastu, kas tas ir
 
 # Programmēšana - pamatkurss
 Autors: **Ieva Kreņģele**
