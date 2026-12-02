@@ -1,4 +1,18 @@
 ieva-programmetaja 
+
+## Skaitļu duelītis
+
+Programmu palaiž ar komandu `python 26.py`.
+
+Formula: (speks * veiksme + 10) // 2
+
+Spēlētājs ievada varoņa vārdu, uzbrukuma spēku
+un veiksmes koeficientu.
+
+Savu darba vietu iekārtoju tā, lai monitors
+atrastos acu līmenī un mugura būtu taisna.
+
+## Piezīmes
 Secinājums: burts f paliek sarkans
 Secinājums: lai zinātu, kas kodā ir mainīts
 Secinājums: kods ne vienmēr saprot visus parametrus (šajā gadījumā "un")
